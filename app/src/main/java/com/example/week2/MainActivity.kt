@@ -11,6 +11,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.week2.ui.theme.Week2Theme
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Text
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -28,7 +32,10 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun IdentityPage(modifier: Modifier = Modifier) {
-    // masih kosong
+    Column(modifier = modifier) {
+        Text("Lala Fadhilah Khairunisa", fontSize = 28.sp, fontWeight = FontWeight.Bold)
+        Text("Mobile Develepor / 607062530006", fontSize = 18.sp)
+    }
 }
 
 @Preview(showBackground = true)
