@@ -15,6 +15,10 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Text
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.dp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -33,6 +37,11 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun IdentityPage(modifier: Modifier = Modifier) {
     Column(modifier = modifier) {
+        Image(
+            painter = painterResource(R.drawable.foto_profil),
+            contentDescription = "Foto Profil",
+            modifier = Modifier.size(120.dp)
+        )
         Text("Lala Fadhilah Khairunisa", fontSize = 28.sp, fontWeight = FontWeight.Bold)
         Text("Mobile Develepor / 607062530006", fontSize = 18.sp)
     }
@@ -45,3 +54,4 @@ fun IdentityPreview() {
         IdentityPage()
     }
 }
+
