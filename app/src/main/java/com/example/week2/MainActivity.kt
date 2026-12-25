@@ -19,6 +19,9 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.size
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.background
+import androidx.compose.material3.Button
+import androidx.compose.ui.graphics.Color
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -43,7 +46,10 @@ fun IdentityPage(modifier: Modifier = Modifier) {
             modifier = Modifier.size(120.dp)
         )
         Text("Lala Fadhilah Khairunisa", fontSize = 28.sp, fontWeight = FontWeight.Bold)
-        Text("Mobile Develepor / 607062530006", fontSize = 18.sp)
+        Text("Mobile Develepor / 607062530006", fontSize = 18.sp,
+                modifier = Modifier.background(Color.LightGray).padding(16.dp)
+        )
+        Button(onClick = { }) { Text("Say Hi!") }
     }
 }
 
