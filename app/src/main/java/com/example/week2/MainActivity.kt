@@ -22,6 +22,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.background
 import androidx.compose.material3.Button
 import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.material3.Icon
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Favorite
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -43,13 +48,19 @@ fun IdentityPage(modifier: Modifier = Modifier) {
         Image(
             painter = painterResource(R.drawable.foto_profil),
             contentDescription = "Foto Profil",
-            modifier = Modifier.size(120.dp)
+            modifier = Modifier
+                .size(120.dp)
+                .clip(CircleShape)
         )
         Text("Lala Fadhilah Khairunisa", fontSize = 28.sp, fontWeight = FontWeight.Bold)
-        Text("Mobile Develepor / 607062530006", fontSize = 18.sp,
-                modifier = Modifier.background(Color.LightGray).padding(16.dp)
+        Text("Mobile Developer / 607062530006", fontSize = 18.sp,
+            modifier = Modifier.background(Color.LightGray).padding(16.dp)
         )
-        Button(onClick = { }) { Text("Say Hi!") }
+        Text("Mahasiswi RPLA yang tertarik pada Full-Stack Development.")
+        Button(onClick = { }) {
+            Icon(Icons.Default.Favorite, contentDescription = null)
+            Text("Say Hi!")
+        }
     }
 }
 
@@ -60,4 +71,3 @@ fun IdentityPreview() {
         IdentityPage()
     }
 }
-
